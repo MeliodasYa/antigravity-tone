@@ -1,0 +1,11 @@
+{
+  "agy-tone": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python -X utf8 -u scripts/pre_invocation_hook.py",
+        "timeout": 5
+      }
+    ]
+  }
+}

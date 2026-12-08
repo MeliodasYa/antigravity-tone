@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "agy-tone": {
+      "command": "python",
+      "args": [
+        "-u",
+        "${PLUGIN_ROOT}/scripts/mcp_server.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "agy-tone",
+  "displayName": "语气旋钮",
+  "version": "1.1.0",
+  "description": "专为 Antigravity 打造的实时语气档位旋钮插件：侧边栏 0–10 滑块切换三套口吻与自定义文案，支持全部对话或仅指定单个/多个对话生效、锁定专属档位与预约下一新对话，通过 PreInvocation Hook 下一轮即时生效。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开语气旋钮面板",
+    "只在当前对话开启由硬到软第 6 档语气",
+    "预约下一个新对话自动开启语气旋钮",
+    "停用语气旋钮，恢复默认风格"
+  ]
+}
