@@ -30,7 +30,7 @@ def _resolve_ui_html_path() -> Path:
 
 APP_RESOURCE = {
     "uri": APP_URI,
-    "name": "语气旋钮面板",
+    "name": "Tone Knob",
     "description": "Apple HIG 风格的 Antigravity 动态语气档位控制面板。",
     "mimeType": "text/html;profile=mcp-app",
     "_meta": {"ui": {"prefersBorder": False}},
@@ -41,7 +41,7 @@ APP_ONLY_META = {"ui": {"visibility": ["app"]}}
 TOOLS: list[dict[str, Any]] = [
     {
         "name": "tone_open_panel",
-        "title": "语气旋钮",
+        "title": "Tone Knob",
         "description": (
             "打开「语气旋钮」交互面板（支持侧边辅助面板与全屏视图），"
             "可切换全部/指定对话生效范围、绑定或管理目标对话，并在 0–10 档位与三套口吻之间实时切换。"
@@ -50,8 +50,8 @@ TOOLS: list[dict[str, Any]] = [
             "ui": {"resourceUri": APP_URI},
             "com.google.antigravity/ui": {
                 "entrypoints": [
-                    {"type": "aux_pane", "title": "语气旋钮"},
-                    {"type": "global", "title": "语气旋钮"},
+                    {"type": "aux_pane", "title": "Tone Knob"},
+                    {"type": "global", "title": "Tone Knob"},
                 ]
             },
         },
