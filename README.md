@@ -1,6 +1,17 @@
-# 语气旋钮 (`agy-tone`)
+# Tone Knob · 语气旋钮 (`agy-tone`)
 
-专为 Google Antigravity 打造的实时语气档位旋钮插件。通过 Apple HIG 风格的 MCP App 侧边栏/全屏交互面板与 `PreInvocation` Hook，在 `0–10` 档位与三套预设口吻间实时切换，支持全部对话或仅指定单个/多个对话生效，默认处于停用状态以保持日常工程对话零打扰。
+<p align="center">
+  <a href="https://github.com/MeliodasYa/antigravity-tone/releases/latest">
+    <img src="https://img.shields.io/github/v/release/MeliodasYa/antigravity-tone?label=Release&color=0071e3" alt="Latest Release" />
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/github/license/MeliodasYa/antigravity-tone?label=License" alt="License" />
+  </a>
+  <img src="https://img.shields.io/badge/Design-Apple%20HIG-1d1d1f" alt="Apple HIG" />
+  <img src="https://img.shields.io/badge/MCP%20App-0%E2%80%9310%20Dial-34c759" alt="MCP App" />
+</p>
+
+专为 Google Antigravity 打造的实时语气档位旋钮插件（插件栏显示名：**Tone Knob**）。通过 Apple HIG 风格的 MCP App 侧边栏/全屏交互面板与 `PreInvocation` Hook，在 `0–10` 档位与三套预设口吻间实时切换，支持全部对话或仅指定单个/多个对话生效，默认处于停用状态以保持日常工程对话零打扰。
 
 ## 核心功能
 

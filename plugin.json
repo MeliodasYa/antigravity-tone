@@ -1,8 +1,17 @@
 {
   "name": "agy-tone",
   "displayName": "Tone Knob",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "专为 Antigravity 打造的实时语气档位旋钮插件：侧边栏 0–10 滑块切换三套口吻与自定义文案，支持全部对话或仅指定单个/多个对话生效、锁定专属档位与预约下一新对话，通过 PreInvocation Hook 下一轮即时生效。",
+  "author": {
+    "name": "MeliodasYa",
+    "url": "https://github.com/MeliodasYa"
+  },
+  "homepage": "https://github.com/MeliodasYa/antigravity-tone",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MeliodasYa/antigravity-tone.git"
+  },
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "打开语气旋钮面板",
